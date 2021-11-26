@@ -187,7 +187,7 @@ Toutes les données utilisées pour ce projet sont à disposition sur le site of
 
 **Skipper Arnaud Boissieres**
 
-![](Images/Rank_Skipper1.png)
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/Rank_Skipper1.png)
 
 ## Visualisation des trajectoires des skippers
 
