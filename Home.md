@@ -185,6 +185,9 @@ Toutes les données utilisées pour ce projet sont à disposition sur le site of
 
 ## Visualisation de l'évolution du rang pendant tout le long de la course pour les skippers
 
+**Skipper Arnaud Boissieres**
+
+![](Images/Rank_Skipper1.png)
 
 ## Visualisation des trajectoires des skippers
 
