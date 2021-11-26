@@ -302,20 +302,9 @@ Toutes les données utilisées pour ce projet sont à disposition sur le site of
 
 `### Interprétation des résultats de la regressions
 
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/Reg_Lin_Interpreation1.png)
 
-### Valeur des coéfficients est : <br> <br> $\hat\theta_{0} = 87.1756  (Intercept)$ <br> $\hat\theta_{1} = -6.4026  (PresenceFoils)$ <br> $\hat\theta_{2} =  -0.9252 (MeanVMG)$
-
-### Le coefficient de détermination de la regression est de : <br>
-$R^2 = 0.924$
-`
-
-`### Pour un risque $\alpha = 5\%$ (avec $\alpha = 0.05$) <br>
-### Si nous passons par la $p-valeur$ nous obtenons :
-### - $p_{\hat\theta_{2}} = 0.33 $ . Puisque $p_{\hat\theta_{2}}>\alpha$ donc le coéfficient associé à _foils_ n'est pas significatif
-
-### En revanche avec le résultat retourné (i.e 0.0) par le modèle OLS de la librairie statsmodel nous ne pouvons rien conclure sur la significativité de la variable mean_vmg_kts. Pour connaître la réel p-valeur de $p_{\hat\theta_{1}}$ il faut calculer cela à "la main". Toutefois, la librairie retourne 0.0 car il s'avère que cette valeur est très très petite et se rapproche de 0. On en déduit donc $p_{\hat\theta_{2}}$ est très inférieur à $\alpha$, ainsi puisque $p_{\hat\theta_{2}} <<\alpha$ donc le coéfficient associé à mean_vmg_kts est significatif. 
-
-### La conclusion est alors la suivante : Le foils n'a que peu d'influence sur le classement final tandis que la vmg moyenne de chaque bâteau à une forte influence sur le classement. Un bâteau avec une vitesse utile vmg très élevé se trouvera logiquement dans les meilleurs du classement final de la course`
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/Reg_Lin_Interpreation2.png)
 
 ## Analyse des caractéristiques techniques du bâteau pour intégrer le TOP 5
 
