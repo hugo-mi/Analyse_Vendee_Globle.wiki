@@ -189,6 +189,38 @@ Toutes les données utilisées pour ce projet sont à disposition sur le site of
 
 ![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/Rank_Skipper1.png)
 
+**Skipper Arnaud Boissieres**
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/Rank_Skipper2.png)
+
+## Analyse de série temporelle
+
+### Visualisation de l'évolution du rang des skipers
+
+**_Arnaud Boissieres_**
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/Rank_Skipper1.png)
+
+**_Kevin Excoffier_**
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/Rank_Skipper2.png)
+
+### Prédiction du rang des skippers
+
+**Application du modèle ARIMA**
+
+**_Kevin Excoffier_**
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/ARIMA_Rank_Fitted_Value.png)
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/ARIMA_Rank_Fitted_Value.png)
+
+**_Yannick Bestaven_**
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/ARIMA_Rank_Fitted_Value1.png)
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/ARIMA_Rank_Fitted_Value1.png)
+
 ## Visualisation des trajectoires des skippers
 
 **Conversion des coordonnées "Longitude et "Latitude""**
@@ -218,3 +250,49 @@ Toutes les données utilisées pour ce projet sont à disposition sur le site of
         position = np.nan
 
     return position`
+
+### Trajet du skipper _Arnaud Boissieres_
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/Trajet_Skipper1_SkipperLast.png)
+
+## Analyse du rang en fonction de la vitesse moyenne "vmg''
+
+**Application d'une regression linéaire simple**
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/RegLin_Rank_VMG.png)
+
+## Analyse entre le gagnant du vendée globle (_Yannick Bestaven_) et le dernier (_Ari Huusela_)
+
+### Visualisation de la Distance To Finish (DTF)
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/DTF_Skipper1_Skipper2.png)
+
+### Visualisation des trajets
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/Trajet_Skipper1_SkipperLast.png)
+
+### Visualisation de la vitesse utile (VMG)
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/VMG_Skipper1_SkipperLast.png)
+
+## Analyse de l'implact d'un foils sur la VMG et le classement 
+
+### Visualisation de l'impact du foils sur la VMG
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/BarChart_Foils_VMG.png)
+
+### Visualisation de l'impact du foils sur le classement final
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/BarChart_Foils_Rank.png)
+
+## Visualisation de la distance totale parcourue de course de chaque skipper
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/Distance_Rank.png)
+
+## Analyse des caractéristiques techniques du bâteau pour intégrer le TOP 5
+
+### Application d'une regression logistique
+
+![](https://github.com/hugo-mi/Analyse_Vendee_Globle/blob/main/Images/Output_RegLogit.png)
+
+Selon les résultats de la regression logistique, les coefficient des variables "Largeur_m", "Surface_voiles_au_pres_m2" et "Voile_quille_acier" sont positifs. Cela signifie que ces 3 paramètres possèdent une influence positive sur le fait d'être dans les 5 premiers du classement. On en déduit donc que les caractéristiques techniques "Largeur_m", "Surface_voiles_au_pres_m2" et "Voile_quille_acier", sont deux paramètres auxquels il est nécéssaire d'apporter un attention particulière lors de la conception du bâteau car si ces paramètres sont bien optimisés il permettront au skipper d'accrocher plus facilement les 5 premières places du classement ainsi obtenir un avantage par rapport aux bâteaux concurrents. Cependant, on remarque que la largeur du bâteau à une plus grande influence sur le fait d'être dans les 5 premiers du classement que les 2 autres paramètres dont le coefficient est positif. De plus, la regression logistique semble confirmer les résultats obtenu par le modèle de regression linéaire et le test de significativé sur la présence du foils car ici encore le coefficient de la variable "Presence_foils" et négatif ce qui signifie qu'il à un influence négative sur la variable cible (finir dans les 5 premiers). Ainsi cette caractéristique technique ne semble pas avoir d'influence sur l'obtention d'un bon classement.
